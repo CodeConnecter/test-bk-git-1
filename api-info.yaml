@@ -1,0 +1,26 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: test-bk-git-1-api
+  description: "OpenAPI spec for test-bk-git-1"
+  annotations:
+    github.com/project-slug: testdemorepo/test-bk-git-1
+spec:
+  type: openapi
+  lifecycle: production
+  owner: group:default/platform-engineering
+  system: system:default/unisys
+  definition: |
+    openapi: "3.0.3"
+    info:
+      title: "test-bk-git-1 API"
+      description: "this is a test repo"
+      version: "1.0.0"
+    paths:
+      /health:
+        get:
+          summary: Health check
+          operationId: healthCheck
+          responses:
+            '200':
+              description: Service is healthy

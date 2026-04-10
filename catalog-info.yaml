@@ -1,0 +1,22 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-bk-git-1
+  description: this is a test repo
+  annotations:
+    github.com/project-slug: testdemorepo/test-bk-git-1
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: test-bk-git-1
+    backstage.io/kubernetes-namespace: development
+  tags:
+    - python
+    - fastapi
+    - rest-api
+    - backend
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/platform-engineering
+  system: system:default/unisys
+  providesApis:
+    - test-bk-git-1-api
